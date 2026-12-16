@@ -2,6 +2,8 @@
 
 **Always know whether you are about to type in Japanese or English.**
 
+![A faint American flag covers the screen while typing English. After switching, a red circle brightens and settles while typing Japanese, fades during scrolling, and returns.](docs/images/demo.gif)
+
 FlagGlass is a menu bar app for macOS that shows your current input source across the whole screen, faintly enough to work through and large enough to notice without looking for it. No more typing half a sentence in the wrong language and deleting it.
 
 The menu bar icon is too small to notice, and the pop-up macOS shows after a switch is gone by the time you type. FlagGlass stays in your peripheral vision instead.
@@ -20,6 +22,16 @@ The menu bar icon is too small to notice, and the pop-up macOS shows after a swi
 - **Multiple displays:** show the overlay on all displays, the main one, or the active one. Plugging in or removing a display is handled automatically.
 - **Click-through:** the overlay never takes a click or keyboard focus, and follows you across Spaces and full-screen apps.
 - **Sharp at any size:** flags are drawn as vectors, without image files.
+
+## Display styles
+
+| | Japanese | English |
+| --- | --- | --- |
+| **Full-Screen Watermark** | ![A faint red circle behind a document](docs/images/watermark-japanese.png) | ![A faint American flag behind a document](docs/images/watermark-english.png) |
+| **Edge Glow** | ![A red glow along the screen edges](docs/images/edge-japanese.png) | ![A blue glow along the screen edges](docs/images/edge-english.png) |
+| **Floating Badge** | ![A glass capsule with the Japanese flag in the top right corner](docs/images/badge-japanese.png) | ![A glass capsule with the American flag in the top right corner](docs/images/badge-english.png) |
+
+The images show FlagGlass with its default settings over a sample document. In the animation, the flag returns sooner after scrolling than it does by default.
 
 ## Zero permissions
 
