@@ -9,17 +9,17 @@ public enum DisplayStyle: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .watermark: "Full-Screen Watermark"
-        case .edge: "Edge Glow / Glass Frame"
-        case .badge: "Liquid Glass Floating Badge"
+        case .watermark: String(localized: "Full-Screen Watermark")
+        case .edge: String(localized: "Edge Glow / Glass Frame")
+        case .badge: String(localized: "Floating Glass Badge")
         }
     }
 
     var summary: String {
         switch self {
-        case .watermark: "A very faint flag covers the whole screen."
-        case .edge: "The center stays clear; only the screen edges are tinted."
-        case .badge: "A small glass capsule sits in one corner."
+        case .watermark: String(localized: "A very faint flag covers the whole screen.")
+        case .edge: String(localized: "The center stays clear; only the screen edges are tinted.")
+        case .badge: String(localized: "A small glass capsule sits in one corner.")
         }
     }
 }
@@ -32,8 +32,8 @@ public enum EdgeFinish: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .glow: "Glow"
-        case .glass: "Glass"
+        case .glow: String(localized: "Glow")
+        case .glass: String(localized: "Glass")
         }
     }
 }
@@ -48,10 +48,10 @@ public enum BadgeCorner: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .topLeft: "Top Left"
-        case .topRight: "Top Right"
-        case .bottomLeft: "Bottom Left"
-        case .bottomRight: "Bottom Right"
+        case .topLeft: String(localized: "Top Left")
+        case .topRight: String(localized: "Top Right")
+        case .bottomLeft: String(localized: "Bottom Left")
+        case .bottomRight: String(localized: "Bottom Right")
         }
     }
 }
@@ -64,8 +64,8 @@ public enum OverlayLevel: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .floating: "Floating"
-        case .statusBar: "Status Bar"
+        case .floating: String(localized: "Floating")
+        case .statusBar: String(localized: "Status Bar")
         }
     }
 
@@ -86,9 +86,9 @@ public enum DisplayTarget: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .all: "All Displays"
-        case .main: "Main Display Only"
-        case .active: "Active Display Only"
+        case .all: String(localized: "All Displays")
+        case .main: String(localized: "Main Display Only")
+        case .active: String(localized: "Active Display Only")
         }
     }
 }
@@ -101,8 +101,8 @@ public enum MenuBarIconStyle: String, CaseIterable, Identifiable, Sendable {
 
     var title: String {
         switch self {
-        case .flag: "Flag (🇯🇵 / 🇺🇸)"
-        case .minimal: "Minimal (あ / A)"
+        case .flag: String(localized: "Flag (🇯🇵 / 🇺🇸)")
+        case .minimal: String(localized: "Minimal (あ / A)")
         }
     }
 }

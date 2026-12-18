@@ -58,16 +58,16 @@ struct AppsSettingsTab: View {
         panel.directoryURL = URL(filePath: "/Applications")
         panel.allowedContentTypes = [.applicationBundle]
         panel.allowsMultipleSelection = true
-        panel.prompt = "Exclude"
-        panel.message = "Choose apps that should hide the overlay while they are in front."
+        panel.prompt = String(localized: "Exclude")
+        panel.message = String(localized: "Choose apps that should hide the overlay while they are in front.")
         guard panel.runModal() == .OK else { return }
 
         let rejected = model.appsMonitor.exclude(bundlesAt: panel.urls)
         guard !rejected.isEmpty else { return }
         let alert = NSAlert()
-        alert.messageText = "Some apps could not be added"
-        alert.informativeText = "No bundle ID was found in: "
-            + rejected.map(\.lastPathComponent).joined(separator: ", ")
+        alert.messageText = String(localized: "Some apps could not be added")
+        let names = rejected.map(\.lastPathComponent).joined(separator: ", ")
+        alert.informativeText = String(localized: "No bundle ID was found in: \(names)")
         alert.runModal()
     }
 

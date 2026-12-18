@@ -70,13 +70,13 @@ struct GeneralSettingsTab: View {
         Picker("Treat as", selection: override(for: source.id)) {
             Text("Automatic").tag(InputLanguage?.none)
             ForEach(InputLanguage.allCases, id: \.self) { language in
-                Text(language == .other ? "Other (no flag)" : language.displayName)
+                Text(language == .other ? String(localized: "Other (no flag)") : language.displayName)
                     .tag(InputLanguage?.some(language))
             }
         }
     }
 
-    private func identifier(_ title: String, _ value: String) -> some View {
+    private func identifier(_ title: LocalizedStringKey, _ value: String) -> some View {
         LabeledContent(title) {
             Text(value)
                 .font(.callout.monospaced())

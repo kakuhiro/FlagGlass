@@ -75,12 +75,17 @@ public final class AppModel {
 
     /// A short explanation for the menu when nothing is drawn, or `nil` while the overlay is on.
     var hiddenReason: String? {
-        if settings.isPaused { return "Paused" }
+        if settings.isPaused { return String(localized: "Paused") }
         if appsMonitor.isExcludedAppFrontmost {
-            return "Hidden while \(appsMonitor.frontmostName ?? "an excluded app") is in front"
+            let app = appsMonitor.frontmostName ?? String(localized: "an excluded app")
+            return String(localized: "Hidden while \(app) is in front")
         }
-        if currentLanguage == .other { return "No flag for this input source" }
-        if settings.opacity(for: currentLanguage) == 0 { return "\(currentLanguage.displayName) is set to 0%" }
+        if currentLanguage == .other { return String(localized: "No flag for this input source") }
+        if settings.opacity(for: currentLanguage) == 0 {
+            // The percentage is an argument, so the key holds no bare % sign.
+            let zero = 0.0.formatted(.percent)
+            return String(localized: "\(currentLanguage.displayName) is set to \(zero)")
+        }
         return nil
     }
 

@@ -31,7 +31,7 @@ struct OpacitySlider: View {
 
 /// A labeled slider with its value spelled out next to it.
 struct PercentSlider: View {
-    let title: String
+    let title: LocalizedStringKey
     @Binding var value: Double
     let range: ClosedRange<Double>
     var titleWidth: CGFloat?
@@ -61,7 +61,7 @@ struct PercentSlider: View {
 
 /// A labeled slider for a duration in seconds.
 struct SecondsSlider: View {
-    let title: String
+    let title: LocalizedStringKey
     @Binding var value: Double
     let range: ClosedRange<Double>
     let fractionDigits: Int
@@ -82,6 +82,7 @@ struct SecondsSlider: View {
     }
 
     private var formatted: String {
-        "\(value.formatted(.number.precision(.fractionLength(fractionDigits)).locale(Locale(identifier: "en_US")))) s"
+        let number = value.formatted(.number.precision(.fractionLength(fractionDigits)).locale(Locale(identifier: "en_US")))
+        return String(localized: "\(number) s", comment: "A duration in seconds, such as 3.0 s")
     }
 }

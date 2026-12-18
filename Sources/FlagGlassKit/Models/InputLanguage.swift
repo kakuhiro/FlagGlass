@@ -10,9 +10,9 @@ public enum InputLanguage: String, Codable, CaseIterable, Sendable {
 
     public var displayName: String {
         switch self {
-        case .japanese: "Japanese"
-        case .english: "English"
-        case .other: "Other"
+        case .japanese: String(localized: "Japanese")
+        case .english: String(localized: "English")
+        case .other: String(localized: "Other")
         }
     }
 

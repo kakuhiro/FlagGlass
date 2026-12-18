@@ -26,9 +26,9 @@ public struct SettingsView: View {
 
 /// Explanatory text below a settings section.
 struct SectionFooter: View {
-    private let text: String
+    private let text: LocalizedStringKey
 
-    init(_ text: String) {
+    init(_ text: LocalizedStringKey) {
         self.text = text
     }
 

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- The first sandboxed launch moves the settings of an earlier, unsandboxed
+         build into the app's container, so they are kept. -->
+    <key>Move</key>
+    <array>
+        <string>${Library}/Preferences/io.github.kakuhiro.FlagGlass.plist</string>
+    </array>
+</dict>
+</plist>

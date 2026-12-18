@@ -1,0 +1,113 @@
+/* Japanese. Keys are the English text in the code, with %@ for each interpolation.
+   After changing UI text, run: python3 scripts/check_localization.py */
+
+/* Menu bar */
+"Show Overlay" = "オーバーレイを表示";
+"Settings…" = "設定…";
+"Quit FlagGlass" = "FlagGlass を終了";
+"FlagGlass, paused" = "FlagGlass、一時停止中";
+"FlagGlass, %@" = "FlagGlass、%@";
+"Input source ID: %@" = "入力ソース ID: %@";
+"Paused" = "一時停止中";
+"an excluded app" = "除外したアプリ";
+"Hidden while %@ is in front" = "%@ が前面にある間は非表示";
+"No flag for this input source" = "この入力ソースでは旗を表示しません";
+"%@ is set to %@" = "%@は%@に設定されています";
+
+/* Languages */
+"Japanese" = "日本語";
+"English" = "英語";
+"Other" = "その他";
+"Other (no flag)" = "その他（旗なし）";
+
+/* Settings tabs */
+"Display" = "表示";
+"Appearance" = "外観";
+"Apps" = "アプリ";
+"General" = "一般";
+
+/* Display */
+"Style" = "スタイル";
+"Full-Screen Watermark" = "全画面ウォーターマーク";
+"A very faint flag covers the whole screen." = "ごく薄い旗が画面全体に重なります。";
+"Edge Glow / Glass Frame" = "画面の縁（光 / ガラス）";
+"The center stays clear; only the screen edges are tinted." = "中央はそのままで、画面の縁だけに色が付きます。";
+"Floating Glass Badge" = "ガラスのフローティングバッジ";
+"A small glass capsule sits in one corner." = "小さなガラスのカプセルを画面の隅に表示します。";
+"Also show the floating badge" = "フローティングバッジも表示";
+"Edge Frame" = "画面の縁";
+"Finish" = "仕上げ";
+"Glow" = "光";
+"Glass" = "ガラス";
+"Thickness" = "太さ";
+"Floating Badge" = "フローティングバッジ";
+"Corner" = "位置";
+"Top Left" = "左上";
+"Top Right" = "右上";
+"Bottom Left" = "左下";
+"Bottom Right" = "右下";
+"Placement" = "配置";
+"Show on" = "表示先";
+"All Displays" = "すべてのディスプレイ";
+"Main Display Only" = "メインディスプレイのみ";
+"Active Display Only" = "使用中のディスプレイのみ";
+"Window level" = "ウインドウレベル";
+"Floating" = "フローティング";
+"Status Bar" = "ステータスバー";
+"Status Bar stays above nearly everything. Choose Floating if the overlay gets in the way of full-screen video or games." = "「ステータスバー」はほぼすべての上に表示されます。フルスクリーンの動画やゲームの邪魔になるときは「フローティング」を選んでください。";
+
+/* Appearance */
+"Opacity" = "不透明度";
+"Drag a slider to preview that language on screen. 0% hides every style for that language." = "スライダーをドラッグしている間、その言語の表示を画面で確かめられます。0% にすると、その言語ではどのスタイルも表示しません。";
+"Scrolling" = "スクロール";
+"Fade the watermark while scrolling" = "スクロール中はウォーターマークを薄くする";
+"It returns shortly after you stop, or at once when you press a key or click." = "止めると少しして元に戻ります。キーを押すかクリックするとすぐに戻ります。";
+"Faded opacity" = "薄くしたときの不透明度";
+"Return after" = "戻るまで";
+"%@ s" = "%@ 秒";
+"Dark Mode" = "ダークモード";
+"Red Circle Only" = "赤い丸だけ";
+"Draws the Japanese flag without its white field." = "日本の国旗を白地なしで表示します。";
+"Adjust opacity in Dark Mode" = "ダークモードで不透明度を調整";
+"Tones down white areas while the system is dark. Red Circle Only keeps its opacity." = "ダークモードの間は白い部分を抑えます。「赤い丸だけ」の不透明度は変わりません。";
+"Dark Mode strength" = "ダークモードでの強さ";
+"Switch Pulse" = "切り替え時の強調";
+"Pulse when the language changes" = "言語が切り替わったら強調する";
+"Briefly raises the opacity, then fades back." = "一瞬だけ濃くしてから元に戻します。";
+"Pulse opacity" = "強調の不透明度";
+"Duration" = "長さ";
+"Also pulse for a language set to 0%" = "0% に設定した言語でも強調する";
+"Test Pulse" = "強調を試す";
+
+/* Apps */
+"Excluded Apps" = "除外するアプリ";
+"No Excluded Apps" = "除外したアプリはありません";
+"Add photo viewers, video players or presentation apps." = "写真ビューア、動画プレーヤー、プレゼンテーションアプリなどを追加できます。";
+"The overlay is hidden while one of these apps is in front." = "これらのアプリが前面にある間はオーバーレイを表示しません。";
+"Add Running App" = "起動中のアプリを追加";
+"No other apps are running" = "ほかに起動中のアプリはありません";
+"Choose from Applications…" = "アプリケーションから選ぶ…";
+"Remove %@" = "%@ を削除";
+"Exclude" = "除外";
+"Choose apps that should hide the overlay while they are in front." = "前面にある間オーバーレイを隠すアプリを選んでください。";
+"Some apps could not be added" = "追加できなかったアプリがあります";
+"No bundle ID was found in: %@" = "バンドル ID が見つかりませんでした: %@";
+
+/* General */
+"Startup" = "起動";
+"Launch at login" = "ログイン時に起動";
+"Available when FlagGlass runs from its app bundle." = "FlagGlass.app から起動したときに使えます。";
+"Waiting for your approval in System Settings" = "システム設定での許可を待っています";
+"Open Login Items…" = "ログイン項目を開く…";
+"Menu Bar" = "メニューバー";
+"Icon" = "アイコン";
+"Flag (🇯🇵 / 🇺🇸)" = "旗（🇯🇵 / 🇺🇸）";
+"Minimal (あ / A)" = "文字（あ / A）";
+"Current Input Source" = "現在の入力ソース";
+"This updates live as you switch. If a source is detected as the wrong language, choose the right one under Treat as." = "切り替えるとすぐに更新されます。言語の判定が違うときは、「言語の指定」で正しい言語を選んでください。";
+"Name" = "名前";
+"Input Source ID" = "入力ソース ID";
+"Input Mode ID" = "入力モード ID";
+"Detected as" = "判定結果";
+"Treat as" = "言語の指定";
+"Automatic" = "自動";
